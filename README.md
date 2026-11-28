@@ -1,6 +1,6 @@
 # Liberty City VR website
 
-A buildless, responsive project website for **Liberty City VR 0.9.5 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/. Work remains local; nothing has been committed, pushed or published by this task.
+A buildless, responsive project website for **Liberty City VR 0.9.6 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/.
 
 ## Preview
 
@@ -20,9 +20,9 @@ Open http://127.0.0.1:4173/. Stop with Ctrl+C. No package installation or build 
 - galleries.js lists the screenshot order and individual accessible descriptions.
 - assets/favicon.svg is a padded LC monogram. Its versioned link in the HTML refreshes the previous cached icon.
 
-Quest 3 and Windows PCVR share release-candidate status. Windows validation covers the main story, all payphone missions and off-road missions with Original Xbox assets and Upstate Liberty enabled. Linux remains experimental pending a native retest of the mission fixes. The latest README, CHANGELOG and PLATFORMS documentation in the main project are the sources of truth.
+Quest 3 and Windows PCVR share release-candidate status. The 0.9.5 Windows playthrough covered the main story, all payphone missions and off-road missions with Original Xbox assets and Upstate Liberty enabled. Linux remains experimental pending a native retest of the mission fixes. Quest 2 installation is experimental pending hardware validation. The latest README, CHANGELOG and PLATFORMS documentation in the main project are the sources of truth.
 
-The overview presents the cumulative feature set across missions and controls, presence and sound, and tools and saves. Until the first public release, keep this section focused on what players can do rather than individual version fixes or upgrade instructions. After public release, future updates can introduce per-release summaries. This remains a source-only release; do not add APK download claims or imply that the original game is bundled.
+The overview presents the cumulative feature set across missions and controls, presence and sound, and tools and saves. The release notes link to the main project's changelog. Setup supports prebuilt PCVR kits and local source builds. Quest users build the APK locally, and all users supply their own GTA III files.
 
 ## Screenshot galleries
 
@@ -47,24 +47,23 @@ Use captions to identify target, asset profile and optional effects when known. 
 ## Sources and credits
 
 - Main project: https://github.com/kornacious/liberty-city-vr
-- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#095--release-candidate
+- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#096--release-candidate
+- Setup guide: https://github.com/kornacious/liberty-city-vr/blob/main/tools/setup/README.md
 - Platform scope: https://github.com/kornacious/liberty-city-vr/blob/main/PLATFORMS.md
 - Vice City VR foundation: https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr-quest
 - Full-body IK fork: https://github.com/whachuvr/vice-city-vr-quest
 - Historical context: https://www.rockstargames.com/newswire/article/3933o7ko43o839/grand-theft-auto-the-trilogy-the-definitive-edition-and-more-coming-so?ssl=1
 - Original release anniversary: https://www.rockstargames.com/videos/45r58989?resolution=720p
 
-Content was reconciled with local project documentation on November 22, 2026. Review release/platform descriptions and public repository accessibility before launch. The 25-year reference marks October 22, 2026; it is not a live age counter. No current player-count claim is made.
+Content was reconciled with local project documentation on November 28, 2026. The 25-year reference marks October 22, 2026; it is not a live age counter. No current player-count claim is made.
 
 ## Verification
 
 Checked locally on Windows on November 22, 2026. All seven galleries passed previous/next wraparound checks. Enlarged-image navigation stayed synchronized with the inline gallery; keyboard left/right navigation, Escape dismissal and focus return passed. Layouts at 320, 390, 768 and 1280 pixels had no horizontal overflow, with square frames in every category. All seven current images loaded and browser logs contained no warnings or errors. All 47 screenshot URLs and six page/code/icon/font URLs returned HTTP 200. JavaScript syntax, local references, HTML ID uniqueness and CSS brace checks passed. The no-JavaScript first-image fallback is retained in the HTML. No game compilation or deployment was needed.
 
-## Future GitHub Pages publication
+## GitHub Pages publication
 
-The local Git repository uses main, with no remote or initial commit. Review the site first. Before any commit, apply the required privacy hooks following the main project's agent instructions and tools/PRIVACY.md; before publication, run the required history audit. No hooks have been bypassed and no commit attempted here.
-
-When ready, create the public repository kornacious.github.io, add its remote locally and push the reviewed files. In GitHub's Settings > Pages, choose Deploy from a branch, main, / (root). The .nojekyll file keeps the site static. No GitHub Actions workflow, secret, backend or Sites hosting is required. Publishing this website does not establish that the main repository is ready to become public.
+Before committing or publishing, follow the main project's device privacy instructions in AGENTS.md and tools/PRIVACY.md. The site repository uses the main branch. For branch-based GitHub Pages publishing, select main and / (root) in Settings > Pages. The .nojekyll file keeps the site static.
 
 ## Asset notices
 
