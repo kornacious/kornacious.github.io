@@ -1,6 +1,6 @@
 # Liberty City VR website
 
-A buildless, responsive project website for **Liberty City VR 0.9.7 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/.
+A buildless, responsive project website for **Liberty City VR 0.9.8 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/.
 
 ## Preview
 
@@ -47,7 +47,7 @@ Use captions to identify target, asset profile and optional effects when known. 
 ## Sources and credits
 
 - Main project: https://github.com/kornacious/liberty-city-vr
-- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#097--release-candidate
+- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#098--release-candidate
 - Setup guide: https://github.com/kornacious/liberty-city-vr/blob/main/tools/setup/README.md
 - Platform scope: https://github.com/kornacious/liberty-city-vr/blob/main/PLATFORMS.md
 - Vice City VR foundation: https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr-quest
