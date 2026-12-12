@@ -1,6 +1,6 @@
 # Liberty City VR website
 
-A buildless, responsive project website for **Liberty City VR 0.9.12 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/.
+A buildless, responsive project website for **Liberty City VR 0.9.13 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/.
 
 ## Preview
 
@@ -47,16 +47,16 @@ Use captions to identify target, asset profile and optional effects when known. 
 ## Sources and credits
 
 - Main project: https://github.com/kornacious/liberty-city-vr
-- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#0912--release-candidate
+- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#0913--release-candidate
 - UnflatVR project tracking: https://unflatvr.com/game/quest/liberty-city-vr-kornacious/
 - Setup guide: https://github.com/kornacious/liberty-city-vr/blob/main/tools/setup/README.md
-- Platform scope: https://github.com/kornacious/liberty-city-vr/blob/main/PLATFORMS.md
+- Platform scope: https://github.com/kornacious/liberty-city-vr/blob/main/docs/PLATFORMS.md
 - Vice City VR foundation: https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr-quest
 - Full-body IK fork: https://github.com/whachuvr/vice-city-vr-quest
 - Historical context: https://www.rockstargames.com/newswire/article/3933o7ko43o839/grand-theft-auto-the-trilogy-the-definitive-edition-and-more-coming-so?ssl=1
 - Original release anniversary: https://www.rockstargames.com/videos/45r58989?resolution=720p
 
-Content was reconciled with local project documentation on December 9, 2026. The 25-year reference marks October 22, 2026; it is not a live age counter. No current player-count claim is made.
+Content was reconciled with local project documentation on December 12, 2026. The 25-year reference marks October 22, 2026; it is not a live age counter. No current player-count claim is made.
 
 ## Verification
 
