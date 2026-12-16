@@ -26,7 +26,7 @@ The overview presents the cumulative feature set across missions and controls, p
 
 ## Screenshot galleries
 
-All 47 supplied screenshots are used. Original files are preserved: the complete collection is about 9.9 MB, and only the current image in each gallery loads as its section approaches the viewport. There is no autoplay or eager download of the whole collection.
+All 49 supplied screenshots are used. Original files are preserved: the complete collection is about 10.0 MB, and only the current image in each gallery loads as its section approaches the viewport. There is no autoplay or eager download of the whole collection.
 
 | Folder | Images | Order |
 | --- | ---: | --- |
@@ -36,9 +36,9 @@ All 47 supplied screenshots are used. Original files are preserved: the complete
 | assets/screenshots/presence | 2 | presence1 through presence2 |
 | assets/screenshots/audio | 3 | audio1 through audio3 |
 | assets/screenshots/visuals | 6 | visuals1 through visuals6 |
-| assets/screenshots/manager | 5 | manager1 through manager5 |
+| assets/screenshots/launcher | 7 | launcher1 through launcher7 |
 
-Each gallery uses a **1:1 image frame**. Square gameplay captures fill it; landscape manager captures are letterboxed with object-fit: contain, preserving their full interface. The underlying files retain their original dimensions and compression. Clicking a screenshot opens the larger viewer, which offers previous/next controls and a link to the original. Left/right keyboard keys navigate the focused gallery or open viewer. Escape closes the viewer and returns focus to its opening link. Galleries wrap at both ends and maintain independent positions.
+Each gallery uses a **1:1 image frame**. Square gameplay captures fill it; landscape launcher captures are letterboxed with object-fit: contain, preserving their full interface. The underlying files retain their original dimensions and compression. Clicking a screenshot opens the larger viewer, which offers previous/next controls and a link to the original. Left/right keyboard keys navigate the focused gallery or open viewer. Escape closes the viewer and returns focus to its opening link. Galleries wrap at both ends and maintain independent positions.
 
 To add or replace an image, place it in the matching folder and edit that category's entries in galleries.js. Each entry needs src and a meaningful alt description. Update the first image, caption and initial count in index.html too, so the no-JavaScript fallback stays consistent. Without JavaScript, the first screenshot in each category remains visible and links directly to the original; gallery controls stay hidden. The old generated SVG screenshot placeholders have been removed.
 

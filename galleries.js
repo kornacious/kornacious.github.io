@@ -198,28 +198,36 @@ const screenshotGalleries = {
       }
     ]
   },
-  "manager": {
-    "title": "Manager and tools",
+  "launcher": {
+    "title": "Launcher and tools",
     "images": [
       {
-        "src": "assets/screenshots/manager/manager1.png",
-        "alt": "The manager’s desktop renderer debug viewer workflow"
+        "src": "assets/screenshots/launcher/launcher1.png",
+        "alt": "Windows PCVR home screen in Liberty City VR Launcher v1.1.0 with v0.9.15 status, pre-launch asset toggles and quick access"
       },
       {
-        "src": "assets/screenshots/manager/manager2.png",
-        "alt": "The manager’s build and install screen with PC and Xbox asset variants"
+        "src": "assets/screenshots/launcher/launcher2.png",
+        "alt": "Install & Build view configured for Windows PCVR v0.9.15 release archives, PC and Original Xbox variants, curated mods and legacy PCVR migration"
       },
       {
-        "src": "assets/screenshots/manager/manager3.png",
-        "alt": "The manager’s Windows PCVR launch workflow"
+        "src": "assets/screenshots/launcher/launcher3.png",
+        "alt": "Standalone Headset home screen showing a personal Quest 3 device on APK 0.9.15, pre-launch asset and ASTC Cache toggles, and local Build & Deploy controls"
       },
       {
-        "src": "assets/screenshots/manager/manager4.png",
-        "alt": "The manager’s curated Upstate Liberty mod workflow"
+        "src": "assets/screenshots/launcher/launcher4.png",
+        "alt": "Settings & Tool Locations screen with pinned Game Assets validation, auto-managed CMake, FFmpeg, ffprobe and 7-Zip paths, and quick folder shortcuts"
       },
       {
-        "src": "assets/screenshots/manager/manager5.png",
-        "alt": "The manager’s save transfer screen"
+        "src": "assets/screenshots/launcher/launcher5.png",
+        "alt": "Manage Music playlist screen with drag-and-drop track ordering, ffprobe validation, radio board export and PCVR ↔ Standalone Headset music sync"
+      },
+      {
+        "src": "assets/screenshots/launcher/launcher6.png",
+        "alt": "Transfer & Saves screen showing PCVR Upstate Liberty and personal Quest 3 device save slots, ZIP backup/restore, Headset ↔ PC transfer and Folder / LAN Save Sync"
+      },
+      {
+        "src": "assets/screenshots/launcher/launcher7.png",
+        "alt": "Releases & Updates screen managing decoupled Launcher releases (launcher-v1.1.0 / v1.0.0) and Liberty City VR game releases (v0.9.15 / v0.9.14) independently"
       }
     ]
   }
