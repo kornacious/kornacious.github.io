@@ -1,6 +1,6 @@
 # Liberty City VR website
 
-A buildless, responsive project website for **Liberty City VR 0.9.13 Release Candidate**, prepared for GitHub Pages at https://kornacious.github.io/.
+A buildless, responsive project website for **Liberty City VR 0.9.15 Release Candidate** and decoupled **Setup & Launcher 1.1.0** (`launcher-v1.1.0`), prepared for GitHub Pages at https://kornacious.github.io/.
 
 ## Preview
 
@@ -20,9 +20,9 @@ Open http://127.0.0.1:4173/. Stop with Ctrl+C. No package installation or build 
 - galleries.js lists the screenshot order and individual accessible descriptions.
 - assets/favicon.svg is a padded LC monogram. Its versioned link in the HTML refreshes the previous cached icon.
 
-Quest 3 and Windows PCVR share release-candidate status. The 0.9.5 Windows playthrough covered the main story, all payphone missions and off-road missions with Original Xbox assets and Upstate Liberty enabled. Standalone Pico 4 is experimental with initial hardware validation (PICO OS 5.13.8); standalone Pico 4 Pro and Quest 2 installations remain experimental pending hardware validation; Linux PCVR remains experimental pending a native retest of the mission fixes. The latest README, CHANGELOG and PLATFORMS documentation in the main project are the sources of truth.
+Quest 3 and Windows PCVR share release-candidate status. The 0.9.5 Windows playthrough covered the main story, all payphone missions and off-road missions with Original Xbox assets and Upstate Liberty enabled. Standalone Pico 4 is experimental with initial hardware validation (PICO OS 5.13.8: clean boot, first mission completion and save reloading across restarts); standalone Pico 4 Pro and Quest 2 installations remain experimental pending hardware validation; Linux PCVR remains experimental pending a native retest of the mission fixes. The latest README, CHANGELOG, LAUNCHER_CHANGELOG and PLATFORMS documentation in the main project are the sources of truth.
 
-The overview presents the cumulative feature set across missions and controls, presence and sound, and tools and saves. The release notes link to the main project's changelog. Setup supports prebuilt PCVR kits and local source builds. Standalone headset users (Quest / Pico) build the APK locally, and all users supply their own GTA III PC files (from Steam or the original CD version) or Original Xbox US 1.0 disc image.
+The overview presents the cumulative feature set across missions and controls, presence and sound, and visuals, mods and launcher tools. Game release notes (`v0.9.15`) and decoupled Setup & Launcher release notes (`launcher-v1.1.0`) are linked separately. Slim offline Setup deploys the Universal Launcher, which downloads lean PCVR release archives or builds standalone APKs locally from GitHub's release source archive. All users supply their own GTA III PC files (from Steam or the original CD version) or Original Xbox US 1.0 disc image.
 
 ## Screenshot galleries
 
@@ -47,7 +47,8 @@ Use captions to identify target, asset profile and optional effects when known. 
 ## Sources and credits
 
 - Main project: https://github.com/kornacious/liberty-city-vr
-- Release notes: https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#0913--release-candidate
+- Game release notes (0.9.15): https://github.com/kornacious/liberty-city-vr/blob/main/CHANGELOG.md#0915--release-candidate
+- Setup & Launcher release notes (1.1.0): https://github.com/kornacious/liberty-city-vr/blob/main/tools/LAUNCHER_CHANGELOG.md#110
 - UnflatVR project tracking: https://unflatvr.com/game/quest/liberty-city-vr-kornacious/
 - Setup guide: https://github.com/kornacious/liberty-city-vr/blob/main/tools/setup/README.md
 - Platform scope: https://github.com/kornacious/liberty-city-vr/blob/main/docs/PLATFORMS.md
@@ -56,7 +57,7 @@ Use captions to identify target, asset profile and optional effects when known. 
 - Historical context: https://www.rockstargames.com/newswire/article/3933o7ko43o839/grand-theft-auto-the-trilogy-the-definitive-edition-and-more-coming-so?ssl=1
 - Original release anniversary: https://www.rockstargames.com/videos/45r58989?resolution=720p
 
-Content was reconciled with local project documentation on December 12, 2026. The 25-year reference marks October 22, 2026; it is not a live age counter. No current player-count claim is made.
+Content was reconciled with local project documentation on December 16, 2026. The 25-year reference marks October 22, 2026; it is not a live age counter. No current player-count claim is made.
 
 ## Verification
 
