@@ -3,9 +3,9 @@ const project = 'https://github.com/kornacious/liberty-city-vr';
 const links = {
   source: project,
   setup: `${project}/blob/main/tools/setup/README.md`,
-  releaseNotes: `${project}/blob/main/CHANGELOG.md#0915--release-candidate`,
+  releaseNotes: `${project}/blob/main/CHANGELOG.md#0916--release-candidate`,
   changelog: `${project}/blob/main/CHANGELOG.md`,
-  launcherReleaseNotes: `${project}/blob/main/tools/LAUNCHER_CHANGELOG.md#110`,
+  launcherReleaseNotes: `${project}/blob/main/tools/LAUNCHER_CHANGELOG.md#120`,
   launcherChangelog: `${project}/blob/main/tools/LAUNCHER_CHANGELOG.md`,
   platforms: `${project}/blob/main/docs/PLATFORMS.md`,
   credits: `${project}#credits-and-acknowledgments`,
